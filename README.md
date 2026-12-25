@@ -1,4 +1,4 @@
-![@eden010101](./banner.svg)
+![@eden010101](https://raw.githubusercontent.com/eden010101/eden010101/8305fc3eb0c2f5815b975db5a3c04811f4da0868/banner.svg)
 
 我用这个账号参与 [rcore-os/tgoskits](https://github.com/rcore-os/tgoskits) 的开发。我的另一个账号是 [@geng628](https://github.com/geng628)，可以在那里看我的个人项目。
 
